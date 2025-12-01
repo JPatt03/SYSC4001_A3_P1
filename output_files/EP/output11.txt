@@ -1,0 +1,10 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 | 12 |       NEW |     READY |
+|                 0 | 12 |     READY |   RUNNING |
+|                 5 | 12 |   RUNNING |   WAITING |
+|                11 | 12 |   WAITING |     READY |
+|                11 | 12 |     READY |   RUNNING |
+|                13 | 12 |   RUNNING |TERMINATED |
++------------------------------------------------+

@@ -1,0 +1,31 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 | 10 |       NEW |     READY |
+|                 0 |  9 |       NEW |     READY |
+|                 0 |  5 |       NEW |     READY |
+|                 0 |  5 |     READY |   RUNNING |
+|                12 |  5 |   RUNNING |TERMINATED |
+|                12 |  9 |     READY |   RUNNING |
+|                20 |  9 |   RUNNING |   WAITING |
+|                20 | 10 |     READY |   RUNNING |
+|                21 |  9 |   WAITING |     READY |
+|                21 | 10 |   RUNNING |     READY |
+|                21 |  9 |     READY |   RUNNING |
+|                29 |  9 |   RUNNING |   WAITING |
+|                29 | 10 |     READY |   RUNNING |
+|                30 |  9 |   WAITING |     READY |
+|                30 | 10 |   RUNNING |     READY |
+|                30 |  9 |     READY |   RUNNING |
+|                38 |  9 |   RUNNING |   WAITING |
+|                38 | 10 |     READY |   RUNNING |
+|                39 |  9 |   WAITING |     READY |
+|                39 | 10 |   RUNNING |     READY |
+|                39 |  9 |     READY |   RUNNING |
+|                47 |  9 |   RUNNING |TERMINATED |
+|                47 | 10 |     READY |   RUNNING |
+|                53 | 10 |   RUNNING |   WAITING |
+|                56 | 10 |   WAITING |     READY |
+|                56 | 10 |     READY |   RUNNING |
+|                60 | 10 |   RUNNING |TERMINATED |
++------------------------------------------------+

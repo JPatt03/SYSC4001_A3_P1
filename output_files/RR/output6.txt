@@ -1,0 +1,37 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 |  5 |       NEW |     READY |
+|                 0 |  6 |       NEW |     READY |
+|                 0 |  5 |     READY |   RUNNING |
+|                10 |  5 |   RUNNING |   WAITING |
+|                10 |  6 |     READY |   RUNNING |
+|                12 |  5 |   WAITING |     READY |
+|                12 |  6 |   RUNNING |   WAITING |
+|                12 |  5 |     READY |   RUNNING |
+|                20 |  6 |   WAITING |     READY |
+|                22 |  5 |   RUNNING |   WAITING |
+|                22 |  6 |     READY |   RUNNING |
+|                24 |  5 |   WAITING |     READY |
+|                24 |  6 |   RUNNING |   WAITING |
+|                24 |  5 |     READY |   RUNNING |
+|                32 |  6 |   WAITING |     READY |
+|                34 |  5 |   RUNNING |TERMINATED |
+|                34 |  6 |     READY |   RUNNING |
+|                36 |  6 |   RUNNING |   WAITING |
+|                44 |  6 |   WAITING |     READY |
+|                44 |  6 |     READY |   RUNNING |
+|                46 |  6 |   RUNNING |   WAITING |
+|                54 |  6 |   WAITING |     READY |
+|                54 |  6 |     READY |   RUNNING |
+|                56 |  6 |   RUNNING |   WAITING |
+|                64 |  6 |   WAITING |     READY |
+|                64 |  6 |     READY |   RUNNING |
+|                66 |  6 |   RUNNING |   WAITING |
+|                74 |  6 |   WAITING |     READY |
+|                74 |  6 |     READY |   RUNNING |
+|                76 |  6 |   RUNNING |   WAITING |
+|                84 |  6 |   WAITING |     READY |
+|                84 |  6 |     READY |   RUNNING |
+|                85 |  6 |   RUNNING |TERMINATED |
++------------------------------------------------+
